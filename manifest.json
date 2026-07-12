@@ -1,0 +1,30 @@
+{
+  "id": "luran-ai",
+  "title": "Luran AI App",
+  "industry": "AI/ML Platforms & Dev Tools",
+  "industryId": "ai-ml-platforms-dev-tools",
+  "specialization": "Luran AI",
+  "sourcePlatformGroup": "developer-productivity-platform",
+  "sources": [
+    "AISMSchatbot",
+    "company-brain",
+    "luranAI",
+    "saas-challengers"
+  ],
+  "featureCount": 195,
+  "candidateFeatureCount": 290,
+  "eliminatedSimilarFeatures": 95,
+  "evidenceCount": 407,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 31,
+    "seededRows": 549
+  },
+  "visibleFeatureCount": 25,
+  "featureVisibilityMode": "seeded-or-ai"
+}
