@@ -1,131 +1,5 @@
 [
   {
-    "name": "AI Assistant",
-    "canonicalKey": "ai assistant",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/AIAssistant",
-      "/ai-assistant"
-    ],
-    "sourceProjects": [
-      "AISMSchatbot",
-      "AIpoweredinteractive",
-      "integrator"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/assistant",
-      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/App.js:79",
-        "route": "/ai-assistant",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/components/Layout.js:18",
-        "route": "/ai-assistant",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/pages/AIAssistant.js",
-        "route": "/AIAssistant",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/pages/Dashboard.js:25",
-        "route": "/ai-assistant",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "integrator",
-        "path": "frontend/src/pages/AIAssistant.jsx",
-        "route": "/AIAssistant",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIpoweredinteractive",
-        "path": "frontend/src/pages/AIAssistant.js",
-        "route": "/AIAssistant",
-        "originApp": "ai-ml-platforms-dev-tools/assistant"
-      }
-    ]
-  },
-  {
-    "name": "AI More",
-    "canonicalKey": "ai more",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ai-more"
-    ],
-    "sourceProjects": [
-      "company-brain"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:73",
-        "route": "/ai-more",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "AI Playground",
-    "canonicalKey": "ai playground",
-    "aliases": [],
-    "kinds": [
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/ai-playground"
-    ],
-    "sourceProjects": [
-      "luranAI"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "luranAI",
-        "path": "src/components/layout/Sidebar.tsx:160",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "luranAI",
-        "path": "src/app/(dashboard)/ai-playground/page.tsx",
-        "route": "/ai-playground",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
     "name": "Access Chart",
     "canonicalKey": "access chart",
     "aliases": [],
@@ -178,53 +52,92 @@
     ]
   },
   {
-    "name": "Agent Executable Spec",
-    "canonicalKey": "agent executable spec",
+    "name": "AI Assistant",
+    "canonicalKey": "ai assistant",
     "aliases": [],
     "kinds": [
       "page"
     ],
     "routes": [
-      "cf/agent-executable-spec"
+      "/AIAssistant",
+      "/ai-assistant"
     ],
     "sourceProjects": [
-      "saas-challengers"
+      "AISMSchatbot",
+      "AIpoweredinteractive"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:89",
-        "route": "cf/agent-executable-spec",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/App.js:79",
+        "route": "/ai-assistant",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/components/Layout.js:18",
+        "route": "/ai-assistant",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/AIAssistant.js",
+        "route": "/AIAssistant",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/Dashboard.js:25",
+        "route": "/ai-assistant",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIpoweredinteractive",
+        "path": "frontend/src/pages/AIAssistant.js",
+        "route": "/AIAssistant",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
       }
     ]
   },
   {
-    "name": "Agent Executor",
-    "canonicalKey": "agent executor",
+    "name": "AI Playground",
+    "canonicalKey": "ai playground",
     "aliases": [],
     "kinds": [
+      "navigation",
       "page"
     ],
     "routes": [
-      "gap/agent-executor"
+      "/ai-playground"
     ],
     "sourceProjects": [
-      "saas-challengers"
+      "luranAI"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
       {
+        "kind": "navigation",
+        "sourceProject": "luranAI",
+        "path": "src/components/layout/Sidebar.tsx:160",
+        "route": "",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
         "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:78",
-        "route": "gap/agent-executor",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/ai-playground/page.tsx",
+        "route": "/ai-playground",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -277,7 +190,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:336",
+        "path": "server/routes/ai.js:338",
         "route": "/appeal-preparation",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -427,41 +340,6 @@
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "backend/src/routes/analytics.js:10",
-        "route": "/appointments",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/App.jsx:68",
-        "route": "/appointments",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/components/Layout.jsx:8",
-        "route": "/appointments",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/pages/Appointments.jsx",
-        "route": "/Appointments",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAppointmentSchedulerwithNLP",
-        "path": "frontend/src/pages/Dashboard.jsx:8",
-        "route": "/appointments",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
         "kind": "page",
         "sourceProject": "AISMSchatbot",
         "path": "client/src/App.js:74",
@@ -502,6 +380,41 @@
         "path": "src/app/(dashboard)/appointments/page.tsx",
         "route": "/appointments",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "backend/src/routes/analytics.js:10",
+        "route": "/appointments",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/App.jsx:68",
+        "route": "/appointments",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/components/Layout.jsx:8",
+        "route": "/appointments",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Appointments.jsx",
+        "route": "/Appointments",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAppointmentSchedulerwithNLP",
+        "path": "frontend/src/pages/Dashboard.jsx:8",
+        "route": "/appointments",
+        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
       },
       {
         "kind": "navigation",
@@ -555,111 +468,14 @@
     ]
   },
   {
-    "name": "Audit",
-    "canonicalKey": "audit",
+    "name": "Assessments",
+    "canonicalKey": "assessment",
     "aliases": [],
     "kinds": [
-      "api",
-      "page"
+      "api"
     ],
     "routes": [
-      "/:id/audit",
-      "/ai/audit",
-      "/audit",
-      "/gap-features/_audit",
-      "audit"
-    ],
-    "sourceProjects": [
-      "AIModelCostOrchestrator",
-      "AIProductivityHub",
-      "merged2",
-      "pdfgenius",
-      "saas-challengers",
-      "software-for-agents"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/automateinternational",
-      "ai-ml-platforms-dev-tools/dynamiclocationaware",
-      "ai-ml-platforms-dev-tools/luran-ai",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged",
-      "ai-ml-platforms-dev-tools/product-management-copilot",
-      "ai-ml-platforms-dev-tools/software-for-agents-merged"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/routes/gap-features.js:122",
-        "route": "/gap-features/_audit",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "software-for-agents",
-        "path": "backend/routes/utility.js:105",
-        "route": "/audit",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "software-for-agents",
-        "path": "backend/routes/utility.js:125",
-        "route": "/audit",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "saas-challengers",
-        "path": "backend/routes/utils.js:100",
-        "route": "/audit",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "saas-challengers",
-        "path": "backend/routes/utils.js:80",
-        "route": "/audit",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:69",
-        "route": "audit",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIProductivityHub",
-        "path": "backend/routes/passwordAuditor.js:102",
-        "route": "/:id/audit",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIModelCostOrchestrator",
-        "path": "server/routes/api-keys.js:84",
-        "route": "/ai/audit",
-        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "merged2",
-        "path": "energy-environment-agriculture/unified/original-source/ai-low-pesticide-agriculture/backend/routes/cf-residue-audit-trail.js:73",
-        "route": "/audit",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      }
-    ]
-  },
-  {
-    "name": "Auto Pr From Issue",
-    "canonicalKey": "auto from issue pr",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/auto-pr-from-issue"
+      "/assessments"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -669,36 +485,17 @@
     ],
     "evidence": [
       {
-        "kind": "page",
+        "kind": "api",
         "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:79",
-        "route": "gap/auto-pr-from-issue",
+        "path": "backend/routes/research.js:56",
+        "route": "/assessments",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Auto Retros",
-    "canonicalKey": "auto retro",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "cf/auto-retros"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
+      },
       {
-        "kind": "page",
+        "kind": "api",
         "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:90",
-        "route": "cf/auto-retros",
+        "path": "backend/routes/research.js:76",
+        "route": "/assessments",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -779,7 +576,7 @@
   },
   {
     "name": "Benefits Calculator",
-    "canonicalKey": "benefits calculator",
+    "canonicalKey": "benefit calculator",
     "aliases": [],
     "kinds": [
       "api",
@@ -799,7 +596,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:201",
+        "path": "server/routes/ai.js:203",
         "route": "/benefits-calculator",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -835,7 +632,7 @@
   },
   {
     "name": "Benefits Navigator",
-    "canonicalKey": "benefits navigator",
+    "canonicalKey": "benefit navigator",
     "aliases": [],
     "kinds": [
       "api",
@@ -855,7 +652,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:281",
+        "path": "server/routes/ai.js:283",
         "route": "/benefits-navigator",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -1035,16 +832,20 @@
     "canonicalKey": "campaign",
     "aliases": [],
     "kinds": [
+      "api",
       "navigation",
       "page"
     ],
     "routes": [
-      "/campaigns"
+      "/campaigns",
+      "/workspaces/:workspaceId/campaigns"
     ],
     "sourceProjects": [
+      "AIDynamiclocationaware",
       "luranAI"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
@@ -1061,6 +862,13 @@
         "path": "src/app/(dashboard)/campaigns/page.tsx",
         "route": "/campaigns",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/governedDelivery.js:10",
+        "route": "/workspaces/:workspaceId/campaigns",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
       }
     ]
   },
@@ -1084,7 +892,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:147",
+        "path": "server/routes/ai.js:149",
         "route": "/case-summary",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
@@ -1095,19 +903,109 @@
     "canonicalKey": "case",
     "aliases": [],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
       "/Cases",
-      "/cases"
+      "/cases",
+      "/evaluations/cases"
     ],
     "sourceProjects": [
-      "AISMSchatbot"
+      "AIDeepfakeDetectionPlatform",
+      "AIHardwareIoT",
+      "AIMonitorrealtimeaudi",
+      "AINetworkascodeplatform",
+      "AIProjectManager",
+      "AISMSchatbot",
+      "AITestGenerationPlatform",
+      "AIWorkflowCapture",
+      "AIassistant",
+      "AIpoweredinteractive",
+      "dynamic-software-interfaces",
+      "software-for-agents"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/browser-extension-platform",
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/rag-platform",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged",
+      "ai-ml-platforms-dev-tools/synthetic-data-generator"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AINetworkascodeplatform",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINetworkascodeplatform",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProjectManager",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProjectManager",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITestGenerationPlatform",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITestGenerationPlatform",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISMSchatbot",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISMSchatbot",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "page",
         "sourceProject": "AISMSchatbot",
@@ -1135,6 +1033,76 @@
         "path": "client/src/pages/Dashboard.js:19",
         "route": "/cases",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "dynamic-software-interfaces",
+        "path": "backend/routes/evaluations.js:6",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "software-for-agents",
+        "path": "backend/routes/agent-workflow.js:74",
+        "route": "/evaluations/cases",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIpoweredinteractive",
+        "path": "backend/routes/authoritative.js:5",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHardwareIoT",
+        "path": "backend/src/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHardwareIoT",
+        "path": "backend/src/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDeepfakeDetectionPlatform",
+        "path": "backend/src/routes/governedWorkflow.js:35",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDeepfakeDetectionPlatform",
+        "path": "backend/src/routes/governedWorkflow.js:48",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMonitorrealtimeaudi",
+        "path": "server/routes/transitSafetyWorkflow.js:3",
+        "route": "/cases",
+        "originApp": "ai-ml-platforms-dev-tools/synthetic-data-generator"
       }
     ]
   },
@@ -1252,7 +1220,7 @@
   },
   {
     "name": "Cf Benefits Retention Optimization",
-    "canonicalKey": "benefits cf optimization retention",
+    "canonicalKey": "benefit cf optimization retention",
     "aliases": [],
     "kinds": [
       "page"
@@ -1346,7 +1314,7 @@
   },
   {
     "name": "Cf Comprehensive Benefits Discovery",
-    "canonicalKey": "benefits cf comprehensive discovery",
+    "canonicalKey": "benefit cf comprehensive discovery",
     "aliases": [],
     "kinds": [
       "page"
@@ -1656,7 +1624,7 @@
   },
   {
     "name": "Cf Real Time Sales Support Coaching For",
-    "canonicalKey": "cf coaching for real sales support time",
+    "canonicalKey": "cf coaching for real sale support time",
     "aliases": [],
     "kinds": [
       "page"
@@ -1708,7 +1676,7 @@
   },
   {
     "name": "Cf Skills Json",
-    "canonicalKey": "cf json skills",
+    "canonicalKey": "cf json skill",
     "aliases": [],
     "kinds": [
       "page"
@@ -1811,10 +1779,10 @@
     ]
   },
   {
-    "name": "Challengers",
+    "name": "Challengers Page",
     "canonicalKey": "challenger",
     "aliases": [
-      "Challengers Page"
+      "Challengers"
     ],
     "kinds": [
       "api",
@@ -1822,8 +1790,7 @@
     ],
     "routes": [
       "/:id/challengers",
-      "/ChallengersPage",
-      "challengers"
+      "/ChallengersPage"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -1837,13 +1804,6 @@
         "sourceProject": "saas-challengers",
         "path": "backend/routes/incumbents.js:132",
         "route": "/:id/challengers",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:72",
-        "route": "challengers",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
@@ -1885,32 +1845,6 @@
         "sourceProject": "luranAI",
         "path": "src/app/(dashboard)/chat-agents/page.tsx",
         "route": "/chat-agents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Code Aware Similarity",
-    "canonicalKey": "aware code similarity",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "cf/code-aware-similarity"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:91",
-        "route": "cf/code-aware-similarity",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -1961,13 +1895,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:89",
-        "route": "/gap/contradiction-detector",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:109",
         "route": "/gap/contradiction-detector",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -1975,62 +1902,9 @@
     ]
   },
   {
-    "name": "Customer Portal",
-    "canonicalKey": "customer portal",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/customer-portal"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:80",
-        "route": "gap/customer-portal",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Cycle Time Explainer",
-    "canonicalKey": "cycle explainer time",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/cycle-time-explainer"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:81",
-        "route": "gap/cycle-time-explainer",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Decisions",
+    "name": "Decision",
     "canonicalKey": "decision",
     "aliases": [
-      "Decision",
       "Decisions Page"
     ],
     "kinds": [
@@ -2038,35 +1912,45 @@
       "page"
     ],
     "routes": [
+      "/:id/decision",
       "/DecisionsPage",
       "/api/billing/[id]/decision",
+      "/assessments/:id/decision",
       "/by-decision/:decision",
-      "/decisions"
+      "/decisions",
+      "/jobs/:id/decision",
+      "/work-items/{item_id}/decision",
+      "/workspaces/:workspaceId/decisions"
     ],
     "sourceProjects": [
       "AIAutonomousWebScrapingAgent",
+      "AIDynamiclocationaware",
+      "AIKnowledgeBaseWikiGenerator",
+      "AILocalFirstAgent",
+      "AIOnboardingFlowCreator",
+      "AIQuantumComputingAssistant",
+      "AIRAGPlatform",
       "aIDocumentationAssistant",
-      "company-brain"
+      "company-brain",
+      "saas-challengers",
+      "software-for-agents"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/agent-observability-plus",
       "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
       "ai-ml-platforms-dev-tools/luran-ai",
-      "ai-ml-platforms-dev-tools/meeting-agent"
+      "ai-ml-platforms-dev-tools/meeting-agent",
+      "ai-ml-platforms-dev-tools/rag-platform",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:71",
-        "route": "/decisions",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/components/Layout.tsx:11",
-        "route": "/decisions",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "kind": "api",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "backend/src/governance/router.js:111",
+        "route": "/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "page",
@@ -2076,11 +1960,18 @@
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/components/Layout.tsx:11",
+        "route": "/decisions",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
         "kind": "api",
-        "sourceProject": "AIAutonomousWebScrapingAgent",
-        "path": "backend/routes/cuaFeat_cuaPolicyGuard.js:122",
-        "route": "/by-decision/:decision",
-        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/research.js:162",
+        "route": "/assessments/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
         "kind": "page",
@@ -2088,32 +1979,55 @@
         "path": "frontend/src/pages/DecisionsPage.tsx",
         "route": "/DecisionsPage",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Dependency Graph",
-    "canonicalKey": "dependency graph",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/dependency-graph"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
+      },
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:82",
-        "route": "gap/dependency-graph",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "kind": "api",
+        "sourceProject": "AIAutonomousWebScrapingAgent",
+        "path": "backend/routes/cuaFeat_cuaPolicyGuard.js:122",
+        "route": "/by-decision/:decision",
+        "originApp": "ai-ml-platforms-dev-tools/meeting-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIOnboardingFlowCreator",
+        "path": "backend/src/governance/router.js:112",
+        "route": "/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "software-for-agents",
+        "path": "backend/routes/agent-workflow.js:71",
+        "route": "/jobs/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILocalFirstAgent",
+        "path": "backend/governance/router.js:111",
+        "route": "/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDynamiclocationaware",
+        "path": "server/routes/governedDelivery.js:14",
+        "route": "/workspaces/:workspaceId/decisions",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIQuantumComputingAssistant",
+        "path": "server/governance/router.js:130",
+        "route": "/:id/decision",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRAGPlatform",
+        "path": "backend/routers/governance.py:58",
+        "route": "/work-items/{item_id}/decision",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },
@@ -2134,13 +2048,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:94",
-        "route": "/gap/dept-access-control",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -2167,13 +2074,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:100",
-        "route": "/cf/dept-graphs",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -2236,10 +2136,10 @@
     ]
   },
   {
-    "name": "Displacement",
+    "name": "Displacement Page",
     "canonicalKey": "displacement",
     "aliases": [
-      "Displacement Page"
+      "Displacement"
     ],
     "kinds": [
       "api",
@@ -2247,8 +2147,7 @@
     ],
     "routes": [
       "/:id/displacement",
-      "/DisplacementPage",
-      "displacement"
+      "/DisplacementPage"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -2262,13 +2161,6 @@
         "sourceProject": "saas-challengers",
         "path": "backend/routes/challengers.js:136",
         "route": "/:id/displacement",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:73",
-        "route": "displacement",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
@@ -2300,287 +2192,8 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:174",
+        "path": "server/routes/ai.js:176",
         "route": "/document-review",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Documents",
-    "canonicalKey": "document",
-    "aliases": [
-      "Document",
-      "Document Detail",
-      "Document Page",
-      "Documents Page"
-    ],
-    "kinds": [
-      "api",
-      "model",
-      "navigation",
-      "page"
-    ],
-    "routes": [
-      "/DocumentDetail",
-      "/Documents",
-      "/DocumentsPage",
-      "/analyze/document",
-      "/classify/document",
-      "/documents",
-      "/rag/documents",
-      "/{tag_id}/documents",
-      "documents"
-    ],
-    "sourceProjects": [
-      "AILocalFirstAgent",
-      "AIProjectManager",
-      "AIRAGPlatform",
-      "AISMSchatbot",
-      "AiBusinessAutomation",
-      "company-brain",
-      "document_management",
-      "pdfgenius"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/agent-observability-plus",
-      "ai-ml-platforms-dev-tools/automateinternational",
-      "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/luran-ai",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged",
-      "ai-ml-platforms-dev-tools/product-management-copilot",
-      "ai-ml-platforms-dev-tools/rag-platform"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/pages/DocumentDetail/index.js",
-        "route": "/DocumentDetail",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "pdfgenius",
-        "path": "src/models/DocumentPage.js",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "pdfgenius",
-        "path": "src/models/Document.js",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/App.js:83",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/pages/Documents/index.js",
-        "route": "/Documents",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/routes/search.routes.js:11",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/App.js:73",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/components/Layout.js:13",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/pages/Dashboard.js:20",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISMSchatbot",
-        "path": "client/src/pages/Documents.js",
-        "route": "/Documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:67",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/components/Layout.tsx:7",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/components/Navbar.jsx:37",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/App.jsx:108",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/pages/Dashboard.jsx:13",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProjectManager",
-        "path": "frontend/src/pages/Documents.jsx",
-        "route": "/Documents",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "document_management",
-        "path": "ai-services/main.py:266",
-        "route": "/classify/document",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "document_management",
-        "path": "ai-services/main.py:333",
-        "route": "/analyze/document",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "document_management",
-        "path": "frontend/src/app/documents/page.tsx",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/pages/DocumentDetail.jsx",
-        "route": "/DocumentDetail",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIRAGPlatform",
-        "path": "backend/routers/tags.py:77",
-        "route": "/{tag_id}/documents",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "navigation",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/components/Sidebar.jsx:8",
-        "route": "",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/App.jsx:64",
-        "route": "documents",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/components/Sidebar.jsx:8",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/pages/Dashboard.jsx:18",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRAGPlatform",
-        "path": "frontend/src/pages/Documents.jsx",
-        "route": "/Documents",
-        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AILocalFirstAgent",
-        "path": "backend/routes/crdt.js:108",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AILocalFirstAgent",
-        "path": "backend/routes/crdt.js:116",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiBusinessAutomation",
-        "path": "backend/src/routes/backlogPass5.js:302",
-        "route": "/rag/documents",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiBusinessAutomation",
-        "path": "backend/src/routes/backlogPass5.js:317",
-        "route": "/rag/documents",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiBusinessAutomation",
-        "path": "frontend/src/App.js:438",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiBusinessAutomation",
-        "path": "frontend/src/App.js:675",
-        "route": "/documents",
-        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/pages/DocumentsPage.tsx",
-        "route": "/DocumentsPage",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -2679,7 +2292,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:92",
+        "path": "server/routes/ai.js:94",
         "route": "/eligibility-check",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
@@ -2720,10 +2333,10 @@
     ]
   },
   {
-    "name": "Embedding Models",
+    "name": "Embedding Models Page",
     "canonicalKey": "embedding model",
     "aliases": [
-      "Embedding Models Page"
+      "Embedding Models"
     ],
     "kinds": [
       "page"
@@ -2742,13 +2355,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:79",
-        "route": "/embedding-models",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:75",
         "route": "/embedding-models",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -2764,7 +2370,7 @@
   },
   {
     "name": "Embeddings Store",
-    "canonicalKey": "embeddings store",
+    "canonicalKey": "embedding store",
     "aliases": [],
     "kinds": [
       "page"
@@ -2779,13 +2385,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:92",
-        "route": "/gap/embeddings-store",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -2816,17 +2415,17 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "company-brain",
-        "path": "backend/routes/ai.js:120",
-        "route": "/extract-entities",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIKnowledgeBaseWikiGenerator",
         "path": "backend/src/routes/knowledgeGraphAgents.js:60",
         "route": "/extract-entities",
         "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/routes/ai.js:120",
+        "route": "/extract-entities",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
   },
@@ -3127,7 +2726,7 @@
   },
   {
     "name": "Gap Embeddings Store",
-    "canonicalKey": "embeddings gap store",
+    "canonicalKey": "embedding gap store",
     "aliases": [],
     "kinds": [
       "page"
@@ -3325,7 +2924,7 @@
   },
   {
     "name": "Gap No Benefits Expiration Renewal Reminder Auto",
-    "canonicalKey": "auto benefits expiration gap no reminder renewal",
+    "canonicalKey": "auto benefit expiration gap no reminder renewal",
     "aliases": [],
     "kinds": [
       "page"
@@ -3387,32 +2986,6 @@
         "sourceProject": "AISMSchatbot",
         "path": "client/src/pages/GapNoBenefitsnavigatorMultiprogramEligibilit.jsx",
         "route": "/GapNoBenefitsnavigatorMultiprogramEligibilit",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Gap No CRM Bi Directional Sync Salesforce",
-    "canonicalKey": "bi crm directional gap no salesforce sync",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/batch10/gap-no-crm-bi-directional-sync-salesforce"
-    ],
-    "sourceProjects": [
-      "luranAI"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "luranAI",
-        "path": "src/app/(dashboard)/batch10/gap-no-crm-bi-directional-sync-salesforce/page.tsx",
-        "route": "/batch10/gap-no-crm-bi-directional-sync-salesforce",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -3499,6 +3072,32 @@
         "sourceProject": "luranAI",
         "path": "src/app/(dashboard)/batch10/gap-no-competitor-call-recording-benchmarking/page.tsx",
         "route": "/batch10/gap-no-competitor-call-recording-benchmarking",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Gap No CRM Bi Directional Sync Salesforce",
+    "canonicalKey": "bi crm directional gap no salesforce sync",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/batch10/gap-no-crm-bi-directional-sync-salesforce"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/batch10/gap-no-crm-bi-directional-sync-salesforce/page.tsx",
+        "route": "/batch10/gap-no-crm-bi-directional-sync-salesforce",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -4072,6 +3671,32 @@
     ]
   },
   {
+    "name": "Gap Versioning",
+    "canonicalKey": "gap versioning",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapVersioning"
+    ],
+    "sourceProjects": [
+      "company-brain"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/pages/GapVersioning.tsx",
+        "route": "/GapVersioning",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Gap Webhook Ingest",
     "canonicalKey": "gap ingest webhook",
     "aliases": [],
@@ -4167,54 +3792,47 @@
     ]
   },
   {
-    "name": "Git Integration",
-    "canonicalKey": "git integration",
+    "name": "Graph",
+    "canonicalKey": "graph",
     "aliases": [],
     "kinds": [
-      "page"
+      "api"
     ],
     "routes": [
-      "gap/git-integration"
+      "/graph",
+      "/relations/graph"
     ],
     "sourceProjects": [
-      "saas-challengers"
+      "AIAgentMemoryStore",
+      "ai-operating-system-for-companies",
+      "company-brain"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/agent-observability-plus",
+      "ai-ml-platforms-dev-tools/code-interpreter",
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:83",
-        "route": "gap/git-integration",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Github Sync",
-    "canonicalKey": "github sync",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "cf/github-sync"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
+        "kind": "api",
+        "sourceProject": "ai-operating-system-for-companies",
+        "path": "backend/routes/cf-intent-graph.js:49",
+        "route": "/graph",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:92",
-        "route": "cf/github-sync",
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/routes/knowledge-graph.js:165",
+        "route": "/graph",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAgentMemoryStore",
+        "path": "backend/routes/pass7.js:258",
+        "route": "/relations/graph",
+        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
       }
     ]
   },
@@ -4245,10 +3863,10 @@
     ]
   },
   {
-    "name": "Hybrid Search",
+    "name": "Hybrid Search Page",
     "canonicalKey": "hybrid search",
     "aliases": [
-      "Hybrid Search Page"
+      "Hybrid Search"
     ],
     "kinds": [
       "page"
@@ -4264,13 +3882,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:78",
-        "route": "/hybrid-search",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -4309,7 +3920,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:395",
+        "path": "server/routes/ai.js:397",
         "route": "/income-change-advisor",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -4358,7 +3969,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:309",
+        "path": "server/routes/ai.js:311",
         "route": "/income-verification-guide",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -4386,17 +3997,14 @@
     ]
   },
   {
-    "name": "Incumbents",
+    "name": "Incumbents Page",
     "canonicalKey": "incumbent",
-    "aliases": [
-      "Incumbents Page"
-    ],
+    "aliases": [],
     "kinds": [
       "page"
     ],
     "routes": [
-      "/IncumbentsPage",
-      "incumbents"
+      "/IncumbentsPage"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -4405,13 +4013,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:71",
-        "route": "incumbents",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "saas-challengers",
@@ -4483,13 +4084,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:77",
-        "route": "/ingestion",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:73",
         "route": "/ingestion",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -4523,6 +4117,32 @@
     ]
   },
   {
+    "name": "Invitations",
+    "canonicalKey": "invitation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/invitations"
+    ],
+    "sourceProjects": [
+      "saas-challengers"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/research.js:184",
+        "route": "/invitations",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Issue Triage",
     "canonicalKey": "issue triage",
     "aliases": [],
@@ -4549,10 +4169,10 @@
     ]
   },
   {
-    "name": "Issues",
+    "name": "Issues Page",
     "canonicalKey": "issue",
     "aliases": [
-      "Issues Page"
+      "Issues"
     ],
     "kinds": [
       "api",
@@ -4560,8 +4180,7 @@
     ],
     "routes": [
       "/IssuesPage",
-      "/search/issues",
-      "issues"
+      "/search/issues"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -4580,41 +4199,8 @@
       {
         "kind": "page",
         "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:62",
-        "route": "issues",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
         "path": "frontend/src/pages/IssuesPage.tsx",
         "route": "/IssuesPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Keyboard Palette",
-    "canonicalKey": "keyboard palette",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/keyboard-palette"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:84",
-        "route": "gap/keyboard-palette",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -4665,41 +4251,8 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:87",
-        "route": "/gap/knowledge-refresh-agent",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:107",
         "route": "/gap/knowledge-refresh-agent",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Labels Page",
-    "canonicalKey": "labels",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/LabelsPage"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/pages/LabelsPage.tsx",
-        "route": "/LabelsPage",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -4726,13 +4279,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "software-for-agents",
-        "path": "backend/routes/eval-harness.js:76",
-        "route": "/leaderboard",
-        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
-      },
-      {
-        "kind": "api",
         "sourceProject": "company-brain",
         "path": "backend/routes/retrieval-eval.js:182",
         "route": "/leaderboard",
@@ -4744,6 +4290,13 @@
         "path": "backend/routes/moats.js:69",
         "route": "/leaderboard",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "software-for-agents",
+        "path": "backend/routes/eval-harness.js:76",
+        "route": "/leaderboard",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       }
     ]
   },
@@ -4774,60 +4327,10 @@
     ]
   },
   {
-    "name": "Meeting Transcripts",
-    "canonicalKey": "meeting transcript",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/cf/meeting-transcripts",
-      "/meeting-transcripts"
-    ],
-    "sourceProjects": [
-      "AIBrowserExtensionPlatform",
-      "company-brain"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:101",
-        "route": "/cf/meeting-transcripts",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/components/Layout.tsx:147",
-        "route": "/cf/meeting-transcripts",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "frontend/src/App.js:52",
-        "route": "/meeting-transcripts",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "frontend/src/pages/Dashboard.js:40",
-        "route": "/meeting-transcripts",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      }
-    ]
-  },
-  {
-    "name": "Moat",
+    "name": "Moats Page",
     "canonicalKey": "moat",
     "aliases": [
-      "Moats Page"
+      "Moat"
     ],
     "kinds": [
       "api",
@@ -4835,8 +4338,7 @@
     ],
     "routes": [
       "/:id/moat",
-      "/MoatsPage",
-      "moats"
+      "/MoatsPage"
     ],
     "sourceProjects": [
       "saas-challengers"
@@ -4850,13 +4352,6 @@
         "sourceProject": "saas-challengers",
         "path": "backend/routes/challengers.js:164",
         "route": "/:id/moat",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:76",
-        "route": "moats",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
@@ -4885,13 +4380,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:99",
-        "route": "/cf/multi-llm-voting",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -4936,6 +4424,27 @@
       "ai-ml-platforms-dev-tools/rag-platform"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIKnowledgeBaseWikiGenerator",
+        "path": "frontend/src/App.js:80",
+        "route": "articles/new",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/docs/new.tsx",
+        "route": "/docs/new",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "aIDocumentationAssistant",
+        "path": "src/pages/notes/new.tsx",
+        "route": "/notes/new",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
       {
         "kind": "page",
         "sourceProject": "luranAI",
@@ -5001,27 +4510,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIKnowledgeBaseWikiGenerator",
-        "path": "frontend/src/App.js:80",
-        "route": "articles/new",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "aIDocumentationAssistant",
-        "path": "src/pages/docs/new.tsx",
-        "route": "/docs/new",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "aIDocumentationAssistant",
-        "path": "src/pages/notes/new.tsx",
-        "route": "/notes/new",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIDeepfakeDetectionPlatform",
         "path": "frontend/src/App.jsx:80",
         "route": "/feature/:featureKey/new",
@@ -5053,13 +4541,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:90",
-        "route": "/gap/onboarding-curriculum",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -5104,35 +4585,10 @@
     ]
   },
   {
-    "name": "Plan From Brief",
-    "canonicalKey": "brief from plan",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "cf/plan-from-brief"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:93",
-        "route": "cf/plan-from-brief",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Policies",
+    "name": "Policy",
     "canonicalKey": "policy",
     "aliases": [
+      "Policies",
       "Policies Page"
     ],
     "kinds": [
@@ -5141,17 +4597,66 @@
     ],
     "routes": [
       "/PoliciesPage",
-      "/policies"
+      "/policies",
+      "/policy"
     ],
     "sourceProjects": [
+      "AICodeInterpreter",
+      "AIDeepfakeDetectionPlatform",
+      "AIHardwareIoT",
+      "AINetworkascodeplatform",
+      "AIProjectManager",
+      "AISMSchatbot",
+      "AITestGenerationPlatform",
+      "AIWorkflowCapture",
+      "AIassistant",
       "ai-operating-system-for-companies",
       "company-brain"
     ],
     "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/assistant",
+      "ai-ml-platforms-dev-tools/browser-extension-platform",
       "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/luran-ai"
+      "ai-ml-platforms-dev-tools/dynamiclocationaware",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/rag-platform"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AINetworkascodeplatform",
+        "path": "backend/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProjectManager",
+        "path": "backend/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITestGenerationPlatform",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/governedJobs.js:9",
+        "route": "/policies",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "ai-operating-system-for-companies",
@@ -5169,8 +4674,15 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:70",
-        "route": "/policies",
+        "path": "frontend/src/pages/PoliciesPage.tsx",
+        "route": "/PoliciesPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISMSchatbot",
+        "path": "server/governance/routerFactory.js:52",
+        "route": "/policy",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
@@ -5181,11 +4693,25 @@
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
       {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/pages/PoliciesPage.tsx",
-        "route": "/PoliciesPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+        "kind": "api",
+        "sourceProject": "AIassistant",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHardwareIoT",
+        "path": "backend/src/governance/routerFactory.js:52",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/dynamiclocationaware"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDeepfakeDetectionPlatform",
+        "path": "backend/src/routes/governedWorkflow.js:33",
+        "route": "/policy",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
       }
     ]
   },
@@ -5217,7 +4743,7 @@
   },
   {
     "name": "Pricing Models Page",
-    "canonicalKey": "models pricing",
+    "canonicalKey": "model pricing",
     "aliases": [],
     "kinds": [
       "page"
@@ -5268,10 +4794,10 @@
     ]
   },
   {
-    "name": "Procedures",
+    "name": "Procedures Page",
     "canonicalKey": "procedure",
     "aliases": [
-      "Procedures Page"
+      "Procedures"
     ],
     "kinds": [
       "page"
@@ -5290,13 +4816,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:69",
-        "route": "/procedures",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:9",
         "route": "/procedures",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -5306,76 +4825,6 @@
         "sourceProject": "company-brain",
         "path": "frontend/src/pages/ProceduresPage.tsx",
         "route": "/ProceduresPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Projects Page",
-    "canonicalKey": "projects",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ProjectsPage"
-    ],
-    "sourceProjects": [
-      "AIAgentObservabilityPlus",
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/agent-observability-plus",
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/pages/ProjectsPage.tsx",
-        "route": "/ProjectsPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgentObservabilityPlus",
-        "path": "frontend/src/pages/ProjectsPage.js",
-        "route": "/ProjectsPage",
-        "originApp": "ai-ml-platforms-dev-tools/agent-observability-plus"
-      }
-    ]
-  },
-  {
-    "name": "Queries Page",
-    "canonicalKey": "queries",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/QueriesPage"
-    ],
-    "sourceProjects": [
-      "ai-operating-system-for-companies",
-      "company-brain"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/code-interpreter",
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "ai-operating-system-for-companies",
-        "path": "frontend/src/pages/QueriesPage.tsx",
-        "route": "/QueriesPage",
-        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/pages/QueriesPage.tsx",
-        "route": "/QueriesPage",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -5397,13 +4846,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:88",
-        "route": "/gap/query-route-to-source",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -5541,10 +4983,36 @@
     ]
   },
   {
-    "name": "Retrieval Eval",
+    "name": "Research Workflow",
+    "canonicalKey": "research workflow",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/ResearchWorkflow"
+    ],
+    "sourceProjects": [
+      "saas-challengers"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "saas-challengers",
+        "path": "frontend/src/pages/ResearchWorkflow.tsx",
+        "route": "/ResearchWorkflow",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Retrieval Eval Page",
     "canonicalKey": "eval retrieval",
     "aliases": [
-      "Retrieval Eval Page"
+      "Retrieval Eval"
     ],
     "kinds": [
       "page"
@@ -5560,13 +5028,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:81",
-        "route": "/retrieval-eval",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -5610,6 +5071,42 @@
     ]
   },
   {
+    "name": "Retry",
+    "canonicalKey": "retry",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/jobs/:id/retry",
+      "/runs/:runId/retry"
+    ],
+    "sourceProjects": [
+      "company-brain",
+      "integrator"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/dev-ops-infrastructure",
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "integrator",
+        "path": "backend/src/routes/workflows.js:229",
+        "route": "/runs/:runId/retry",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/routes/ingestion.js:165",
+        "route": "/jobs/:id/retry",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Salesforce",
     "canonicalKey": "salesforce",
     "aliases": [],
@@ -5644,6 +5141,76 @@
     ]
   },
   {
+    "name": "Sample Data Page",
+    "canonicalKey": "data sample",
+    "aliases": [
+      "Sample Data"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/SampleDataPage",
+      "/sample-data"
+    ],
+    "sourceProjects": [
+      "ai-operating-system-for-companies",
+      "company-brain",
+      "saas-challengers",
+      "software-for-agents"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "ai-operating-system-for-companies",
+        "path": "frontend/src/App.tsx:84",
+        "route": "/sample-data",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-operating-system-for-companies",
+        "path": "frontend/src/pages/SampleDataPage.tsx",
+        "route": "/SampleDataPage",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/routes/sample_data.js:105",
+        "route": "/sample-data",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "company-brain",
+        "path": "frontend/src/pages/SampleDataPage.tsx",
+        "route": "/SampleDataPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "saas-challengers",
+        "path": "frontend/src/pages/SampleDataPage.tsx",
+        "route": "/SampleDataPage",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "software-for-agents",
+        "path": "frontend/src/pages/SampleDataPage.tsx",
+        "route": "/SampleDataPage",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
+      }
+    ]
+  },
+  {
     "name": "Scim Sso",
     "canonicalKey": "scim sso",
     "aliases": [],
@@ -5660,13 +5227,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:96",
-        "route": "/gap/scim-sso",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -5724,7 +5284,7 @@
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
-        "path": "server/routes/ai.js:364",
+        "path": "server/routes/ai.js:366",
         "route": "/service-locator",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       },
@@ -5748,6 +5308,105 @@
         "path": "client/src/pages/ServiceLocator.js",
         "route": "/ServiceLocator",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Session",
+    "canonicalKey": "session",
+    "aliases": [
+      "Sessions"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/api/v2/brain/session",
+      "/negotiation/session",
+      "/qod/sessions",
+      "/session",
+      "/sessions"
+    ],
+    "sourceProjects": [
+      "AINetworkascodeplatform",
+      "AIProductivityHub",
+      "AIRAGPlatform",
+      "AIWorkflowCapture",
+      "ai_business_business_automation",
+      "company-brain",
+      "saas-challengers"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/automateinternational",
+      "ai-ml-platforms-dev-tools/browser-extension-platform",
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/product-management-copilot",
+      "ai-ml-platforms-dev-tools/rag-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AINetworkascodeplatform",
+        "path": "backend/routes/camara.js:18",
+        "route": "/qod/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/routes/recordings.js:24",
+        "route": "/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWorkflowCapture",
+        "path": "backend/routes/recordings.js:9",
+        "route": "/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/server.js:113",
+        "route": "/api/v2/brain/session",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/auth.js:75",
+        "route": "/session",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProductivityHub",
+        "path": "backend/routes/focusTimer.js:238",
+        "route": "/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/product-management-copilot"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRAGPlatform",
+        "path": "backend/routers/chat.py:155",
+        "route": "/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIRAGPlatform",
+        "path": "backend/routers/chat.py:161",
+        "route": "/sessions",
+        "originApp": "ai-ml-platforms-dev-tools/rag-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai_business_business_automation",
+        "path": "backend/src/routes/aiBacklog2.ts:237",
+        "route": "/negotiation/session",
+        "originApp": "ai-ml-platforms-dev-tools/automateinternational"
       }
     ]
   },
@@ -5813,6 +5472,13 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIDevOpsInfrastructure",
+        "path": "server/routes/sloErrorBudgetBurn.js:15",
+        "route": "/simulate",
+        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
+      },
+      {
+        "kind": "api",
         "sourceProject": "company-brain",
         "path": "backend/routes/retrieval-eval.js:117",
         "route": "/runs/:id/simulate",
@@ -5824,13 +5490,6 @@
         "path": "backend/routes/pricing.js:98",
         "route": "/simulate",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDevOpsInfrastructure",
-        "path": "server/routes/sloErrorBudgetBurn.js:15",
-        "route": "/simulate",
-        "originApp": "ai-ml-platforms-dev-tools/dev-ops-infrastructure"
       },
       {
         "kind": "api",
@@ -5868,13 +5527,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:86",
-        "route": "/gap/skill-file-generator",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:106",
         "route": "/gap/skill-file-generator",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -5883,7 +5535,7 @@
   },
   {
     "name": "Skills Json",
-    "canonicalKey": "json skills",
+    "canonicalKey": "json skill",
     "aliases": [],
     "kinds": [
       "page"
@@ -5898,13 +5550,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:97",
-        "route": "/cf/skills-json",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -5949,10 +5594,10 @@
     ]
   },
   {
-    "name": "Source Connectors",
+    "name": "Source Connectors Page",
     "canonicalKey": "connector source",
     "aliases": [
-      "Source Connectors Page"
+      "Source Connectors"
     ],
     "kinds": [
       "page"
@@ -5968,13 +5613,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:76",
-        "route": "/source-connectors",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -6012,17 +5650,17 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "saas-challengers",
-        "path": "backend/routes/ai.js:28",
-        "route": "/sprint-planning",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIProjectManager",
         "path": "backend/routes/ai.js:132",
         "route": "/sprint-planning",
         "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "saas-challengers",
+        "path": "backend/routes/ai.js:28",
+        "route": "/sprint-planning",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
   },
@@ -6053,53 +5691,27 @@
     ]
   },
   {
-    "name": "Sprints Page",
-    "canonicalKey": "sprints",
+    "name": "Sso",
+    "canonicalKey": "sso",
     "aliases": [],
     "kinds": [
-      "page"
+      "api"
     ],
     "routes": [
-      "/SprintsPage"
+      "/api/v2/auth/sso"
     ],
     "sourceProjects": [
-      "saas-challengers"
+      "company-brain"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/pages/SprintsPage.tsx",
-        "route": "/SprintsPage",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Sso Integration",
-    "canonicalKey": "integration sso",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/sso-integration"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:85",
-        "route": "gap/sso-integration",
+        "kind": "api",
+        "sourceProject": "company-brain",
+        "path": "backend/server.js:115",
+        "route": "/api/v2/auth/sso",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -6150,13 +5762,6 @@
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:98",
-        "route": "/cf/staleness-pr",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:144",
         "route": "/cf/staleness-pr",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
@@ -6185,32 +5790,6 @@
         "sourceProject": "company-brain",
         "path": "backend/routes/ai.js:152",
         "route": "/staleness-rank",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Standup Summarizer",
-    "canonicalKey": "standup summarizer",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/standup-summarizer"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:86",
-        "route": "gap/standup-summarizer",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -6268,34 +5847,8 @@
     ]
   },
   {
-    "name": "Switching",
-    "canonicalKey": "switching",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "switching"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:74",
-        "route": "switching",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
     "name": "Switching Costs Page",
-    "canonicalKey": "costs switching",
+    "canonicalKey": "cost switching",
     "aliases": [],
     "kinds": [
       "page"
@@ -6332,15 +5885,40 @@
     ],
     "sourceProjects": [
       "AIBrowserExtensionPlatform",
+      "AICodeInterpreter",
       "AiBusinessAutomation",
-      "company-brain"
+      "company-brain",
+      "software-for-agents"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/automateinternational",
       "ai-ml-platforms-dev-tools/browser-extension-platform",
-      "ai-ml-platforms-dev-tools/luran-ai"
+      "ai-ml-platforms-dev-tools/code-interpreter",
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/extensions.js:357",
+        "route": "/tenants",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBrowserExtensionPlatform",
+        "path": "backend/routes/extensions.js:372",
+        "route": "/tenants",
+        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICodeInterpreter",
+        "path": "backend/routes/governedJobs.js:8",
+        "route": "/tenants",
+        "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
+      },
       {
         "kind": "api",
         "sourceProject": "company-brain",
@@ -6357,17 +5935,10 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/extensions.js:357",
+        "sourceProject": "software-for-agents",
+        "path": "backend/routes/agent-workflow.js:43",
         "route": "/tenants",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIBrowserExtensionPlatform",
-        "path": "backend/routes/extensions.js:372",
-        "route": "/tenants",
-        "originApp": "ai-ml-platforms-dev-tools/browser-extension-platform"
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       },
       {
         "kind": "api",
@@ -6386,10 +5957,10 @@
     ]
   },
   {
-    "name": "Tenants Acl",
-    "canonicalKey": "acl tenants",
+    "name": "Tenants Acl Page",
+    "canonicalKey": "acl tenant",
     "aliases": [
-      "Tenants Acl Page"
+      "Tenants Acl"
     ],
     "kinds": [
       "page"
@@ -6405,13 +5976,6 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:82",
-        "route": "/tenants-acl",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -6515,19 +6079,24 @@
   },
   {
     "name": "Utilities Page",
-    "canonicalKey": "utilities",
-    "aliases": [],
+    "canonicalKey": "utility",
+    "aliases": [
+      "Utility Page"
+    ],
     "kinds": [
       "page"
     ],
     "routes": [
-      "/UtilitiesPage"
+      "/UtilitiesPage",
+      "/UtilityPage"
     ],
     "sourceProjects": [
-      "company-brain"
+      "company-brain",
+      "software-for-agents"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
+      "ai-ml-platforms-dev-tools/luran-ai",
+      "ai-ml-platforms-dev-tools/software-for-agents-merged"
     ],
     "evidence": [
       {
@@ -6536,6 +6105,13 @@
         "path": "frontend/src/pages/UtilitiesPage.tsx",
         "route": "/UtilitiesPage",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "software-for-agents",
+        "path": "frontend/src/pages/UtilityPage.tsx",
+        "route": "/UtilityPage",
+        "originApp": "ai-ml-platforms-dev-tools/software-for-agents-merged"
       }
     ]
   },
@@ -6576,28 +6152,12 @@
       "/gap/versioning"
     ],
     "sourceProjects": [
-      "company-brain",
-      "pdfgenius"
+      "company-brain"
     ],
     "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai",
-      "ai-ml-platforms-dev-tools/pdfgenius-merged"
+      "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "pdfgenius",
-        "path": "src/App.js:174",
-        "route": "/gap/versioning",
-        "originApp": "ai-ml-platforms-dev-tools/pdfgenius-merged"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:93",
-        "route": "/gap/versioning",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
       {
         "kind": "page",
         "sourceProject": "company-brain",
@@ -6710,13 +6270,11 @@
     ],
     "routes": [
       "/gap/webhook-ingest",
-      "/webhook-ingest",
-      "gap/webhook-ingest"
+      "/webhook-ingest"
     ],
     "sourceProjects": [
       "ai-operating-system-for-companies",
-      "company-brain",
-      "saas-challengers"
+      "company-brain"
     ],
     "consolidatedFromApps": [
       "ai-ml-platforms-dev-tools/code-interpreter",
@@ -6726,55 +6284,15 @@
       {
         "kind": "page",
         "sourceProject": "ai-operating-system-for-companies",
-        "path": "frontend/src/App.tsx:88",
+        "path": "frontend/src/App.tsx:90",
         "route": "/webhook-ingest",
         "originApp": "ai-ml-platforms-dev-tools/code-interpreter"
       },
       {
         "kind": "page",
         "sourceProject": "company-brain",
-        "path": "frontend/src/App.tsx:95",
-        "route": "/gap/webhook-ingest",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:128",
         "route": "/gap/webhook-ingest",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:87",
-        "route": "gap/webhook-ingest",
-        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
-      }
-    ]
-  },
-  {
-    "name": "Websocket Events",
-    "canonicalKey": "event websocket",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "gap/websocket-events"
-    ],
-    "sourceProjects": [
-      "saas-challengers"
-    ],
-    "consolidatedFromApps": [
-      "ai-ml-platforms-dev-tools/luran-ai"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "saas-challengers",
-        "path": "frontend/src/App.tsx:88",
-        "route": "gap/websocket-events",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
