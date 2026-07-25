@@ -30,6 +30,7 @@
     "canonicalKey": "agent coaching",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -42,6 +43,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/agent-coaching/page.tsx:1",
+        "route": "/agent-coaching",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "page",
         "sourceProject": "luranAI",
@@ -173,12 +181,14 @@
     "canonicalKey": "appeal preparation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/AppealPreparation",
-      "/appeal-preparation"
+      "/appeal-preparation",
+      "/appeal-preparation?tool=appeal-preparation"
     ],
     "sourceProjects": [
       "AISMSchatbot"
@@ -187,6 +197,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/AppealPreparation.js:52",
+        "route": "/appeal-preparation?tool=appeal-preparation",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -579,6 +596,7 @@
     "canonicalKey": "benefit calculator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
@@ -593,6 +611,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/BenefitsCalculator.js:1",
+        "route": "/benefits-calculator",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -635,12 +660,14 @@
     "canonicalKey": "benefit navigator",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/BenefitsNavigator",
-      "/benefits-navigator"
+      "/benefits-navigator",
+      "/benefits-navigator?tool=benefits-navigator"
     ],
     "sourceProjects": [
       "AISMSchatbot"
@@ -649,6 +676,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/BenefitsNavigator.js:48",
+        "route": "/benefits-navigator?tool=benefits-navigator",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -1816,6 +1850,41 @@
     ]
   },
   {
+    "name": "Chat",
+    "canonicalKey": "chat",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-assistant?tool=chat",
+      "/chat"
+    ],
+    "sourceProjects": [
+      "AISMSchatbot"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/AIAssistant.js:83",
+        "route": "/ai-assistant?tool=chat",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISMSchatbot",
+        "path": "server/routes/ai.js:231",
+        "route": "/chat",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Chat Agents",
     "canonicalKey": "agent chat",
     "aliases": [],
@@ -1845,6 +1914,32 @@
         "sourceProject": "luranAI",
         "path": "src/app/(dashboard)/chat-agents/page.tsx",
         "route": "/chat-agents",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Collected So Far",
+    "canonicalKey": "collected far so",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/chat-playground/[industry]"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/chat-playground/[industry]/page.tsx:1",
+        "route": "/chat-playground/[industry]",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -1897,6 +1992,110 @@
         "sourceProject": "company-brain",
         "path": "frontend/src/components/Layout.tsx:109",
         "route": "/gap/contradiction-detector",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Create Email Agent",
+    "canonicalKey": "agent email",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/email-agents/new"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/email-agents/new/page.tsx:1",
+        "route": "/email-agents/new",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Create Sms Campaign",
+    "canonicalKey": "campaign sms",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/sms-campaigns/new"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/sms-campaigns/new/page.tsx:1",
+        "route": "/sms-campaigns/new",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Create Voice Agent",
+    "canonicalKey": "agent voice",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/voice-agents/new"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/voice-agents/new/page.tsx:1",
+        "route": "/voice-agents/new",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Cross Channel Sentiment Rollup",
+    "canonicalKey": "channel cross rollup sentiment",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/sentiment-rollup"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/sentiment-rollup/page.tsx:1",
+        "route": "/sentiment-rollup",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -2294,6 +2493,32 @@
         "sourceProject": "AISMSchatbot",
         "path": "server/routes/ai.js:94",
         "route": "/eligibility-check",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Eligibility Screening",
+    "canonicalKey": "eligibility screening",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/eligibility"
+    ],
+    "sourceProjects": [
+      "AISMSchatbot"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/Eligibility.js:1",
+        "route": "/eligibility",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -3766,6 +3991,32 @@
     ]
   },
   {
+    "name": "Generate Email Draft",
+    "canonicalKey": "draft email generate",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/email-agents/[id]"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/email-agents/[id]/page.tsx:1",
+        "route": "/email-agents/[id]",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Generate Procedure",
     "canonicalKey": "generate procedure",
     "aliases": [],
@@ -3787,6 +4038,41 @@
         "sourceProject": "company-brain",
         "path": "backend/routes/ai.js:57",
         "route": "/generate-procedure",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Generate Report",
+    "canonicalKey": "generate report",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/generate-report",
+      "/reports"
+    ],
+    "sourceProjects": [
+      "AISMSchatbot"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/Reports.js:1",
+        "route": "/reports",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISMSchatbot",
+        "path": "server/routes/ai.js:256",
+        "route": "/generate-report",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -3841,6 +4127,7 @@
     "canonicalKey": "handoff summary",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -3853,6 +4140,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/handoff-summary/page.tsx:1",
+        "route": "/handoff-summary",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "page",
         "sourceProject": "luranAI",
@@ -3903,12 +4197,14 @@
     "canonicalKey": "advisor change income",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/IncomeChangeAdvisor",
-      "/income-change-advisor"
+      "/income-change-advisor",
+      "/income-change-advisor?tool=income-change-advisor"
     ],
     "sourceProjects": [
       "AISMSchatbot"
@@ -3917,6 +4213,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/IncomeChangeAdvisor.js:49",
+        "route": "/income-change-advisor?tool=income-change-advisor",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -3952,12 +4255,14 @@
     "canonicalKey": "guide income verification",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/IncomeVerificationGuide",
-      "/income-verification-guide"
+      "/income-verification-guide",
+      "/income-verification-guide?tool=income-verification-guide"
     ],
     "sourceProjects": [
       "AISMSchatbot"
@@ -3966,6 +4271,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/IncomeVerificationGuide.js:46",
+        "route": "/income-verification-guide?tool=income-verification-guide",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -4716,6 +5028,32 @@
     ]
   },
   {
+    "name": "Predictive Proactive Outreach",
+    "canonicalKey": "outreach predictive proactive",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/proactive-outreach"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/proactive-outreach/page.tsx:1",
+        "route": "/proactive-outreach",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Pricing Mix",
     "canonicalKey": "mix pricing",
     "aliases": [],
@@ -5267,12 +5605,14 @@
     "canonicalKey": "locator service",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
       "/ServiceLocator",
-      "/service-locator"
+      "/service-locator",
+      "/service-locator?tool=service-locator"
     ],
     "sourceProjects": [
       "AISMSchatbot"
@@ -5281,6 +5621,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AISMSchatbot",
+        "path": "client/src/pages/ServiceLocator.js:41",
+        "route": "/service-locator?tool=service-locator",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "api",
         "sourceProject": "AISMSchatbot",
@@ -5589,6 +5936,32 @@
         "sourceProject": "luranAI",
         "path": "src/app/(dashboard)/sms-campaigns/page.tsx",
         "route": "/sms-campaigns",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
+    "name": "Sms Compose",
+    "canonicalKey": "compose sms",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/sms-campaigns/[id]"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/sms-campaigns/[id]/page.tsx:1",
+        "route": "/sms-campaigns/[id]",
         "originApp": "ai-ml-platforms-dev-tools/luran-ai"
       }
     ]
@@ -5993,6 +6366,32 @@
     ]
   },
   {
+    "name": "Test Chat Response",
+    "canonicalKey": "chat response test",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/chat-agents/[id]"
+    ],
+    "sourceProjects": [
+      "luranAI"
+    ],
+    "consolidatedFromApps": [
+      "ai-ml-platforms-dev-tools/luran-ai"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/chat-agents/[id]/page.tsx:1",
+        "route": "/chat-agents/[id]",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      }
+    ]
+  },
+  {
     "name": "Topic Heatmap",
     "canonicalKey": "heatmap topic",
     "aliases": [],
@@ -6056,6 +6455,7 @@
     "canonicalKey": "message translate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "page"
     ],
     "routes": [
@@ -6068,6 +6468,13 @@
       "ai-ml-platforms-dev-tools/luran-ai"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "luranAI",
+        "path": "src/app/(dashboard)/translate-message/page.tsx:1",
+        "route": "/translate-message",
+        "originApp": "ai-ml-platforms-dev-tools/luran-ai"
+      },
       {
         "kind": "page",
         "sourceProject": "luranAI",

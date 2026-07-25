@@ -96,152 +96,152 @@
         {
           "id": "request-intake-001",
           "state": "draft",
-          "reference": "LURAI-0001",
-          "subject": "Access Chart — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Access Chart — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo request intake record for north region; verify evidence and next action before completion."
+          "notes": "Demo request intake record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "request-intake-002",
           "state": "draft",
-          "reference": "LURAI-0002",
-          "subject": "Access Chart — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Access Chart — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "request-intake-003",
           "state": "draft",
-          "reference": "LURAI-0003",
-          "subject": "Access Chart — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Access Chart — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "request-intake-004",
           "state": "draft",
-          "reference": "LURAI-0004",
-          "subject": "Access Chart — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Access Chart — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "request-intake-005",
           "state": "draft",
-          "reference": "LURAI-0005",
-          "subject": "Access Chart — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Access Chart — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo request intake record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo request intake record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "request-intake-006",
           "state": "draft",
-          "reference": "LURAI-0006",
-          "subject": "Access Chart — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Access Chart — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo request intake record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo request intake record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "request-intake-007",
           "state": "draft",
-          "reference": "LURAI-0007",
-          "subject": "Access Chart — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Access Chart — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "request-intake-008",
           "state": "draft",
-          "reference": "LURAI-0008",
-          "subject": "Access Chart — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Access Chart — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo request intake record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo request intake record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "request-intake-009",
           "state": "draft",
-          "reference": "LURAI-0009",
-          "subject": "Access Chart — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Access Chart — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "request-intake-010",
           "state": "draft",
-          "reference": "LURAI-0010",
-          "subject": "Access Chart — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Access Chart — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo request intake record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo request intake record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "request-intake-011",
           "state": "draft",
-          "reference": "LURAI-0011",
-          "subject": "Access Chart — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Access Chart — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "request-intake-012",
           "state": "draft",
-          "reference": "LURAI-0012",
-          "subject": "Access Chart — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Access Chart — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "request-intake-013",
           "state": "draft",
-          "reference": "LURAI-0013",
-          "subject": "Access Chart — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Access Chart — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "request-intake-014",
           "state": "draft",
-          "reference": "LURAI-0014",
-          "subject": "Access Chart — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Access Chart — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo request intake record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo request intake record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "request-intake-015",
           "state": "draft",
-          "reference": "LURAI-0015",
-          "subject": "Access Chart — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Access Chart — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo request intake record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo request intake record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -340,152 +340,152 @@
         {
           "id": "operations-queue-001",
           "state": "queued",
-          "reference": "LURAI-0001",
-          "subject": "Agent Coaching — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Agent Coaching — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo operations queue record for north region; verify evidence and next action before completion."
+          "notes": "Demo operations queue record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "operations-queue-002",
           "state": "queued",
-          "reference": "LURAI-0002",
-          "subject": "Agent Coaching — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Agent Coaching — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "operations-queue-003",
           "state": "queued",
-          "reference": "LURAI-0003",
-          "subject": "Agent Coaching — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Agent Coaching — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "operations-queue-004",
           "state": "queued",
-          "reference": "LURAI-0004",
-          "subject": "Agent Coaching — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Agent Coaching — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "operations-queue-005",
           "state": "queued",
-          "reference": "LURAI-0005",
-          "subject": "Agent Coaching — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Agent Coaching — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "operations-queue-006",
           "state": "queued",
-          "reference": "LURAI-0006",
-          "subject": "Agent Coaching — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Agent Coaching — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "operations-queue-007",
           "state": "queued",
-          "reference": "LURAI-0007",
-          "subject": "Agent Coaching — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Agent Coaching — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "operations-queue-008",
           "state": "queued",
-          "reference": "LURAI-0008",
-          "subject": "Agent Coaching — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Agent Coaching — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo operations queue record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo operations queue record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "operations-queue-009",
           "state": "queued",
-          "reference": "LURAI-0009",
-          "subject": "Agent Coaching — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Agent Coaching — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "operations-queue-010",
           "state": "queued",
-          "reference": "LURAI-0010",
-          "subject": "Agent Coaching — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Agent Coaching — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo operations queue record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo operations queue record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "operations-queue-011",
           "state": "queued",
-          "reference": "LURAI-0011",
-          "subject": "Agent Coaching — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Agent Coaching — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "operations-queue-012",
           "state": "queued",
-          "reference": "LURAI-0012",
-          "subject": "Agent Coaching — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Agent Coaching — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "operations-queue-013",
           "state": "queued",
-          "reference": "LURAI-0013",
-          "subject": "Agent Coaching — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Agent Coaching — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "operations-queue-014",
           "state": "queued",
-          "reference": "LURAI-0014",
-          "subject": "Agent Coaching — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Agent Coaching — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "operations-queue-015",
           "state": "queued",
-          "reference": "LURAI-0015",
-          "subject": "Agent Coaching — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Agent Coaching — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -583,152 +583,152 @@
         {
           "id": "quality-review-001",
           "state": "pending",
-          "reference": "LURAI-0001",
-          "subject": "AI Assistant — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "AI Assistant — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo quality review record for north region; verify evidence and next action before completion."
+          "notes": "Demo quality review record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "quality-review-002",
           "state": "pending",
-          "reference": "LURAI-0002",
-          "subject": "AI Assistant — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "AI Assistant — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "quality-review-003",
           "state": "pending",
-          "reference": "LURAI-0003",
-          "subject": "AI Assistant — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "AI Assistant — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "quality-review-004",
           "state": "pending",
-          "reference": "LURAI-0004",
-          "subject": "AI Assistant — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "AI Assistant — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "quality-review-005",
           "state": "pending",
-          "reference": "LURAI-0005",
-          "subject": "AI Assistant — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "AI Assistant — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo quality review record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo quality review record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "quality-review-006",
           "state": "pending",
-          "reference": "LURAI-0006",
-          "subject": "AI Assistant — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "AI Assistant — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo quality review record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo quality review record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "quality-review-007",
           "state": "pending",
-          "reference": "LURAI-0007",
-          "subject": "AI Assistant — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "AI Assistant — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "quality-review-008",
           "state": "pending",
-          "reference": "LURAI-0008",
-          "subject": "AI Assistant — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "AI Assistant — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo quality review record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo quality review record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "quality-review-009",
           "state": "pending",
-          "reference": "LURAI-0009",
-          "subject": "AI Assistant — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "AI Assistant — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "quality-review-010",
           "state": "pending",
-          "reference": "LURAI-0010",
-          "subject": "AI Assistant — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "AI Assistant — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo quality review record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo quality review record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "quality-review-011",
           "state": "pending",
-          "reference": "LURAI-0011",
-          "subject": "AI Assistant — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "AI Assistant — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "quality-review-012",
           "state": "pending",
-          "reference": "LURAI-0012",
-          "subject": "AI Assistant — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "AI Assistant — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "quality-review-013",
           "state": "pending",
-          "reference": "LURAI-0013",
-          "subject": "AI Assistant — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "AI Assistant — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "quality-review-014",
           "state": "pending",
-          "reference": "LURAI-0014",
-          "subject": "AI Assistant — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "AI Assistant — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo quality review record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo quality review record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "quality-review-015",
           "state": "pending",
-          "reference": "LURAI-0015",
-          "subject": "AI Assistant — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "AI Assistant — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo quality review record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo quality review record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -826,152 +826,152 @@
         {
           "id": "risk-assessment-001",
           "state": "identified",
-          "reference": "LURAI-0001",
-          "subject": "AI Playground — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "AI Playground — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion."
+          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "risk-assessment-002",
           "state": "identified",
-          "reference": "LURAI-0002",
-          "subject": "AI Playground — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "AI Playground — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "risk-assessment-003",
           "state": "identified",
-          "reference": "LURAI-0003",
-          "subject": "AI Playground — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "AI Playground — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "risk-assessment-004",
           "state": "identified",
-          "reference": "LURAI-0004",
-          "subject": "AI Playground — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "AI Playground — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "risk-assessment-005",
           "state": "identified",
-          "reference": "LURAI-0005",
-          "subject": "AI Playground — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "AI Playground — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "risk-assessment-006",
           "state": "identified",
-          "reference": "LURAI-0006",
-          "subject": "AI Playground — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "AI Playground — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "risk-assessment-007",
           "state": "identified",
-          "reference": "LURAI-0007",
-          "subject": "AI Playground — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "AI Playground — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "risk-assessment-008",
           "state": "identified",
-          "reference": "LURAI-0008",
-          "subject": "AI Playground — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "AI Playground — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "risk-assessment-009",
           "state": "identified",
-          "reference": "LURAI-0009",
-          "subject": "AI Playground — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "AI Playground — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "risk-assessment-010",
           "state": "identified",
-          "reference": "LURAI-0010",
-          "subject": "AI Playground — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "AI Playground — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "risk-assessment-011",
           "state": "identified",
-          "reference": "LURAI-0011",
-          "subject": "AI Playground — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "AI Playground — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "risk-assessment-012",
           "state": "identified",
-          "reference": "LURAI-0012",
-          "subject": "AI Playground — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "AI Playground — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "risk-assessment-013",
           "state": "identified",
-          "reference": "LURAI-0013",
-          "subject": "AI Playground — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "AI Playground — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "risk-assessment-014",
           "state": "identified",
-          "reference": "LURAI-0014",
-          "subject": "AI Playground — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "AI Playground — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "risk-assessment-015",
           "state": "identified",
-          "reference": "LURAI-0015",
-          "subject": "AI Playground — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "AI Playground — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1068,152 +1068,152 @@
         {
           "id": "evidence-management-001",
           "state": "requested",
-          "reference": "LURAI-0001",
-          "subject": "Answer Query — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Answer Query — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo evidence management record for north region; verify evidence and next action before completion."
+          "notes": "Demo evidence management record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "evidence-management-002",
           "state": "requested",
-          "reference": "LURAI-0002",
-          "subject": "Answer Query — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Answer Query — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "evidence-management-003",
           "state": "requested",
-          "reference": "LURAI-0003",
-          "subject": "Answer Query — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Answer Query — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "evidence-management-004",
           "state": "requested",
-          "reference": "LURAI-0004",
-          "subject": "Answer Query — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Answer Query — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "evidence-management-005",
           "state": "requested",
-          "reference": "LURAI-0005",
-          "subject": "Answer Query — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Answer Query — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "evidence-management-006",
           "state": "requested",
-          "reference": "LURAI-0006",
-          "subject": "Answer Query — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Answer Query — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "evidence-management-007",
           "state": "requested",
-          "reference": "LURAI-0007",
-          "subject": "Answer Query — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Answer Query — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "evidence-management-008",
           "state": "requested",
-          "reference": "LURAI-0008",
-          "subject": "Answer Query — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Answer Query — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo evidence management record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo evidence management record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "evidence-management-009",
           "state": "requested",
-          "reference": "LURAI-0009",
-          "subject": "Answer Query — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Answer Query — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "evidence-management-010",
           "state": "requested",
-          "reference": "LURAI-0010",
-          "subject": "Answer Query — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Answer Query — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo evidence management record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo evidence management record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "evidence-management-011",
           "state": "requested",
-          "reference": "LURAI-0011",
-          "subject": "Answer Query — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Answer Query — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "evidence-management-012",
           "state": "requested",
-          "reference": "LURAI-0012",
-          "subject": "Answer Query — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Answer Query — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "evidence-management-013",
           "state": "requested",
-          "reference": "LURAI-0013",
-          "subject": "Answer Query — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Answer Query — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "evidence-management-014",
           "state": "requested",
-          "reference": "LURAI-0014",
-          "subject": "Answer Query — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Answer Query — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "evidence-management-015",
           "state": "requested",
-          "reference": "LURAI-0015",
-          "subject": "Answer Query — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Answer Query — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1311,152 +1311,152 @@
         {
           "id": "exception-resolution-001",
           "state": "open",
-          "reference": "LURAI-0001",
-          "subject": "Appeal Preparation — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Appeal Preparation — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion."
+          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "exception-resolution-002",
           "state": "open",
-          "reference": "LURAI-0002",
-          "subject": "Appeal Preparation — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Appeal Preparation — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "exception-resolution-003",
           "state": "open",
-          "reference": "LURAI-0003",
-          "subject": "Appeal Preparation — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Appeal Preparation — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "exception-resolution-004",
           "state": "open",
-          "reference": "LURAI-0004",
-          "subject": "Appeal Preparation — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Appeal Preparation — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "exception-resolution-005",
           "state": "open",
-          "reference": "LURAI-0005",
-          "subject": "Appeal Preparation — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Appeal Preparation — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "exception-resolution-006",
           "state": "open",
-          "reference": "LURAI-0006",
-          "subject": "Appeal Preparation — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Appeal Preparation — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "exception-resolution-007",
           "state": "open",
-          "reference": "LURAI-0007",
-          "subject": "Appeal Preparation — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Appeal Preparation — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "exception-resolution-008",
           "state": "open",
-          "reference": "LURAI-0008",
-          "subject": "Appeal Preparation — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Appeal Preparation — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "exception-resolution-009",
           "state": "open",
-          "reference": "LURAI-0009",
-          "subject": "Appeal Preparation — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Appeal Preparation — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "exception-resolution-010",
           "state": "open",
-          "reference": "LURAI-0010",
-          "subject": "Appeal Preparation — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Appeal Preparation — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "exception-resolution-011",
           "state": "open",
-          "reference": "LURAI-0011",
-          "subject": "Appeal Preparation — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Appeal Preparation — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "exception-resolution-012",
           "state": "open",
-          "reference": "LURAI-0012",
-          "subject": "Appeal Preparation — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Appeal Preparation — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "exception-resolution-013",
           "state": "open",
-          "reference": "LURAI-0013",
-          "subject": "Appeal Preparation — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Appeal Preparation — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "exception-resolution-014",
           "state": "open",
-          "reference": "LURAI-0014",
-          "subject": "Appeal Preparation — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Appeal Preparation — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "exception-resolution-015",
           "state": "open",
-          "reference": "LURAI-0015",
-          "subject": "Appeal Preparation — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Appeal Preparation — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1554,152 +1554,152 @@
         {
           "id": "approval-control-001",
           "state": "prepared",
-          "reference": "LURAI-0001",
-          "subject": "Applicants — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Applicants — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo approval control record for north region; verify evidence and next action before completion."
+          "notes": "Demo approval control record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "approval-control-002",
           "state": "prepared",
-          "reference": "LURAI-0002",
-          "subject": "Applicants — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Applicants — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "approval-control-003",
           "state": "prepared",
-          "reference": "LURAI-0003",
-          "subject": "Applicants — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Applicants — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "approval-control-004",
           "state": "prepared",
-          "reference": "LURAI-0004",
-          "subject": "Applicants — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Applicants — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "approval-control-005",
           "state": "prepared",
-          "reference": "LURAI-0005",
-          "subject": "Applicants — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Applicants — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo approval control record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo approval control record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "approval-control-006",
           "state": "prepared",
-          "reference": "LURAI-0006",
-          "subject": "Applicants — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Applicants — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo approval control record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo approval control record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "approval-control-007",
           "state": "prepared",
-          "reference": "LURAI-0007",
-          "subject": "Applicants — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Applicants — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "approval-control-008",
           "state": "prepared",
-          "reference": "LURAI-0008",
-          "subject": "Applicants — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Applicants — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo approval control record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo approval control record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "approval-control-009",
           "state": "prepared",
-          "reference": "LURAI-0009",
-          "subject": "Applicants — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Applicants — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "approval-control-010",
           "state": "prepared",
-          "reference": "LURAI-0010",
-          "subject": "Applicants — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Applicants — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo approval control record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo approval control record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "approval-control-011",
           "state": "prepared",
-          "reference": "LURAI-0011",
-          "subject": "Applicants — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Applicants — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "approval-control-012",
           "state": "prepared",
-          "reference": "LURAI-0012",
-          "subject": "Applicants — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Applicants — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "approval-control-013",
           "state": "prepared",
-          "reference": "LURAI-0013",
-          "subject": "Applicants — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Applicants — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "approval-control-014",
           "state": "prepared",
-          "reference": "LURAI-0014",
-          "subject": "Applicants — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Applicants — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo approval control record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo approval control record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "approval-control-015",
           "state": "prepared",
-          "reference": "LURAI-0015",
-          "subject": "Applicants — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Applicants — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo approval control record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo approval control record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1797,152 +1797,152 @@
         {
           "id": "performance-reporting-001",
           "state": "requested",
-          "reference": "LURAI-0001",
-          "subject": "Applications — North Region",
+          "reference": "LURAN-AI-0001",
+          "subject": "Applications — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion."
+          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion. — North Region — North Region — North Region"
         },
         {
           "id": "performance-reporting-002",
           "state": "requested",
-          "reference": "LURAI-0002",
-          "subject": "Applications — Enterprise Account",
+          "reference": "LURAN-AI-0002",
+          "subject": "Applications — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-03",
-          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion."
+          "dueDate": "2026-08-06",
+          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "performance-reporting-003",
           "state": "requested",
-          "reference": "LURAI-0003",
-          "subject": "Applications — Quarterly Cycle",
+          "reference": "LURAN-AI-0003",
+          "subject": "Applications — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-05",
-          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion."
+          "dueDate": "2026-08-11",
+          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "performance-reporting-004",
           "state": "requested",
-          "reference": "LURAI-0004",
-          "subject": "Applications — Priority Queue",
+          "reference": "LURAN-AI-0004",
+          "subject": "Applications — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-07",
-          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion."
+          "dueDate": "2026-08-16",
+          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "performance-reporting-005",
           "state": "requested",
-          "reference": "LURAI-0005",
-          "subject": "Applications — Operations Review",
+          "reference": "LURAN-AI-0005",
+          "subject": "Applications — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-09",
-          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion."
+          "dueDate": "2026-08-21",
+          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "performance-reporting-006",
           "state": "requested",
-          "reference": "LURAI-0006",
-          "subject": "Applications — Customer Request",
+          "reference": "LURAN-AI-0006",
+          "subject": "Applications — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-11",
-          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion."
+          "dueDate": "2026-08-26",
+          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "performance-reporting-007",
           "state": "requested",
-          "reference": "LURAI-0007",
-          "subject": "Applications — Compliance Check",
+          "reference": "LURAN-AI-0007",
+          "subject": "Applications — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-13",
-          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion."
+          "dueDate": "2026-08-31",
+          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "performance-reporting-008",
           "state": "requested",
-          "reference": "LURAI-0008",
-          "subject": "Applications — Service Window",
+          "reference": "LURAN-AI-0008",
+          "subject": "Applications — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-15",
-          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion."
+          "dueDate": "2026-09-05",
+          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window"
         },
         {
           "id": "performance-reporting-009",
           "state": "requested",
-          "reference": "LURAI-0009",
-          "subject": "Applications — Quality Sample",
+          "reference": "LURAN-AI-0009",
+          "subject": "Applications — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-17",
-          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion."
+          "dueDate": "2026-09-10",
+          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "performance-reporting-010",
           "state": "requested",
-          "reference": "LURAI-0010",
-          "subject": "Applications — Management Review",
+          "reference": "LURAN-AI-0010",
+          "subject": "Applications — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-19",
-          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion."
+          "dueDate": "2026-09-15",
+          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review"
         },
         {
           "id": "performance-reporting-011",
           "state": "requested",
-          "reference": "LURAI-0011",
-          "subject": "Applications — Exception Follow-up",
+          "reference": "LURAN-AI-0011",
+          "subject": "Applications — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-21",
-          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion."
+          "dueDate": "2026-09-20",
+          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "performance-reporting-012",
           "state": "requested",
-          "reference": "LURAI-0012",
-          "subject": "Applications — Evidence Package",
+          "reference": "LURAN-AI-0012",
+          "subject": "Applications — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-08-23",
-          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion."
+          "dueDate": "2026-09-25",
+          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "performance-reporting-013",
           "state": "requested",
-          "reference": "LURAI-0013",
-          "subject": "Applications — Planning Cycle",
+          "reference": "LURAN-AI-0013",
+          "subject": "Applications — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion."
+          "dueDate": "2026-09-30",
+          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "performance-reporting-014",
           "state": "requested",
-          "reference": "LURAI-0014",
-          "subject": "Applications — Performance Review",
+          "reference": "LURAN-AI-0014",
+          "subject": "Applications — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-08-27",
-          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion."
+          "dueDate": "2026-10-05",
+          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "performance-reporting-015",
           "state": "requested",
-          "reference": "LURAI-0015",
-          "subject": "Applications — Final Verification",
+          "reference": "LURAN-AI-0015",
+          "subject": "Applications — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-08-29",
-          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion."
+          "dueDate": "2026-10-10",
+          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification"
         }
       ]
     }
